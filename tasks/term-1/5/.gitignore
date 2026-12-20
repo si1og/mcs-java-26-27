@@ -7,3 +7,5 @@ build
 !gradle/wrapper/gradle-wrapper.jar
 /IMDB Dataset.csv
 *.predictions.csv
+!/IMDB Dataset.csv.predictions.csv
+!/example.csv.predictions.csv
